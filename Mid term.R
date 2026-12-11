@@ -114,7 +114,6 @@ plot(fitted_m3, residuals_m3,
 
 abline(h = 0, col = "red", lty = 2)
 
-
 #Identify unusually large residuals
 standardised_residuals <-
   residuals_m3 / sigma(m3)
